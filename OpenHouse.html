@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open House Horizon University Indonesia 2026</title>
+    
+    <!-- Memanggil Google Fonts untuk tipografi judul, tulisan tangan tiket, dan teks isi -->
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Playfair+Display:wght@700;900&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Menghubungkan file HTML dengan file CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= 1. HEADER ================= -->
+    <header id="beranda">
+        <h1>OPEN HOUSE HORIZON 2026</h1>
+        <p><strong>Explore Your Future in Technology &amp; Innovation</strong> — Universitas Horizon Indonesia, Karawang</p>
+    </header>
+
+    <!-- ================= 2. NAVIGASI ================= -->
+    <nav>
+        <!-- Hyperlink internal menuju masing-masing ID section -->
+        <a href="#tentang">Tentang Acara</a>
+        <a href="#jadwal">Jadwal Kegiatan</a>
+        <a href="#video">Teaser Video</a>
+        <a href="#pendaftaran">Form Pendaftaran</a>
+        <a href="#merchandise">Official Merchandise</a>
+    </nav>
+
+    <!-- ================= 3. MAIN CONTENT ================= -->
+    <main>
+
+        <!-- SECTION 1: TENTANG ACARA & POSTER -->
+        <section id="tentang">
+            <h2 class="section-title">Tentang Open House Horizon</h2>
+            <div class="about-grid">
+                <div>
+                    <!-- Menampilkan gambar/poster kegiatan -->
+                    <img src="gambar/poster.jpeg" alt="Poster Open House Horizon University" class="poster-img">
+                </div>
+                <div>
+                    <!-- Paragraf dengan text formatting (strong, em) -->
+                    <p>Selamat datang di <strong>Open House Horizon University Indonesia 2026</strong>! Acara tahunan yang diselenggarakan oleh <em>Fakultas Teknologi Informasi dan Komputer (FICT)</em> untuk memperkenalkan lingkungan kampus, fasilitas laboratorium, serta karya inovatif mahasiswa.</p>
+                    
+                    <p class="mt-small"><strong>Benefit yang akan kamu dapatkan:</strong></p>
+                    <!-- Unordered List (daftar poin) -->
+                    <ul class="highlight-list">
+                        <li><em>Campus Tour</em> eksklusif ke seluruh fasilitas kampus Karawang.</li>
+                        <li>Workshop interaktif <strong>Coding &amp; UI/UX Design</strong> bersama dosen dan mahasiswa.</li>
+                        <li>Informasi jalur beasiswa dan konsultasi karir IT.</li>
+                        <li>E-Sertifikat dan <em>doorprize</em> menarik di akhir sesi.</li>
+                    </ul>
+                    
+                    <!-- Hyperlink eksternal menuju website kampus -->
+                    <p>Kunjungi situs resmi kampus di <a href="https://horizon.ac.id" target="_blank" class="link-maroon">horizon.ac.id</a> untuk informasi akademik lebih lanjut.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: TABEL JADWAL KEGIATAN -->
+        <section id="jadwal">
+            <h2 class="section-title">Jadwal Rangkaian Kegiatan</h2>
+            <p>Acara berlangsung selama <strong>2 hari penuh</strong> di Aula Utama &amp; Gedung FICT Universitas Horizon Indonesia:</p>
+            
+            <!-- Tabel jadwal minimal 3 baris data -->
+            <table>
+                <thead>
+                    <tr>
+                        <th>Hari / Tanggal</th>
+                        <th>Waktu</th>
+                        <th>Nama Sesi Kegiatan</th>
+                        <th>Lokasi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Hari ke-1</strong> (Sabtu, 19 Des 2026)</td>
+                        <td>09.00 - 11.30 WIB</td>
+                        <td>Opening Ceremony &amp; Seminar Teknologi Masa Depan</td>
+                        <td>Auditorium Utama</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Hari ke-1</strong> (Sabtu, 19 Des 2026)</td>
+                        <td>13.00 - 15.30 WIB</td>
+                        <td>Workshop Basic Web Programming &amp; UI/UX</td>
+                        <td>Lab Komputer FICT</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Hari ke-2</strong> (Minggu, 20 Des 2026)</td>
+                        <td>09.00 - 12.00 WIB</td>
+                        <td>Pameran Karya Mahasiswa &amp; Konsultasi Beasiswa</td>
+                        <td>Lobby Gedung B</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Hari ke-2</strong> (Minggu, 20 Des 2026)</td>
+                        <td>13.30 - 16.00 WIB</td>
+                        <td>Campus Tour, Games &amp; Closing Party</td>
+                        <td>Area Kampus Horizon</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+            <!-- SECTION 3: VIDEO KEGIATAN (HTML IFRAME) -->
+        <section id="video">
+            <h2 class="section-title">Kilas Balik &amp; Teaser Kampus</h2>
+            <p>Intip profil dan suasana kampus Horizon University Indonesia melalui video <strong>The First 10-Story Campus in Karawang</strong>:</p>
+            
+            <!-- Menyematkan video YouTube menggunakan tag iframe -->
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/07HIb2foFdA" title="The First 10-Story Campus in Karawang - Horizon University Indonesia" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <!-- SECTION 4: FORM PENDAFTARAN & OUTPUT TIKET -->
+        <section id="pendaftaran">
+            <h2 class="section-title">Formulir Pendaftaran Peserta</h2>
+            <p class="mb-medium">Isi data diri kamu di bawah ini untuk mendapatkan <strong>E-Ticket Open House Horizon</strong> secara otomatis.</p>
+
+            <!-- Form Pendaftaran dengan 9 input wajib + 2 tombol -->
+            <form id="registrationForm" class="form-grid">
+                <!-- 1. Nama Lengkap -->
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap *</label>
+                    <input type="text" id="nama" name="nama" placeholder="Contoh: Wilda Ayu Winingsih" required>
+                </div>
+
+                <!-- 2. NIM -->
+                <div class="form-group">
+                    <label for="nim">NIM / Nomor Identitas Pelajar *</label>
+                    <input type="text" id="nim" name="nim" placeholder="Contoh: 202601001" required>
+                </div>
+
+                <!-- 3. Email -->
+                <div class="form-group">
+                    <label for="email">Alamat Email (Gmail) *</label>
+                    <input type="email" id="email" name="email" placeholder="nama@gmail.com" required>
+                </div>
+
+                <!-- 4. Nomor Telepon -->
+                <div class="form-group">
+                    <label for="telepon">Nomor HP / WhatsApp *</label>
+                    <input type="tel" id="telepon" name="telepon" placeholder="0812xxxxxxxx" required>
+                </div>
+
+                <!-- 5. Jenis Kelamin (Radio Button) -->
+                <div class="form-group">
+                    <label>Jenis Kelamin *</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="gender" value="Perempuan" required> Perempuan</label>
+                        <label><input type="radio" name="gender" value="Laki-laki"> Laki-laki</label>
+                    </div>
+                </div>
+
+                <!-- 6. Program Studi (Dropdown Select) -->
+                <div class="form-group">
+                    <label for="prodi">Program Studi / Asal Sekolah *</label>
+                    <select id="prodi" name="prodi" required>
+                        <option value="">-- Pilih Program Studi / Kategori --</option>
+                        <option value="S1 Sistem Informasi">S1 Sistem Informasi</option>
+                        <option value="S1 Informatika">S1 Informatika</option>
+                        <option value="Siswa SMA/SMK Sederajat">Siswa SMA/SMK Sederajat</option>
+                        <option value="Umum">Umum</option>
+                    </select>
+                </div>
+
+                <!-- 7. Pilihan Kegiatan (Dropdown Select) -->
+                <div class="form-group">
+                    <label for="kegiatan">Pilihan Hari Kegiatan *</label>
+                    <select id="kegiatan" name="kegiatan" required>
+                        <option value="Hari ke-1 (Sabtu)">Hari ke-1 (Sabtu - Seminar &amp; Workshop)</option>
+                        <option value="Hari ke-2 (Minggu)">Hari ke-2 (Minggu - Pameran &amp; Tour)</option>
+                        <option value="Full Day (Hari ke-1 &amp; ke-2)">Full Day (Hari ke-1 &amp; ke-2)</option>
+                    </select>
+                </div>
+
+                <!-- 8. Tanggal Pendaftaran -->
+                <div class="form-group">
+                    <label for="tanggal">Tanggal Pendaftaran *</label>
+                    <input type="date" id="tanggal" name="tanggal" required>
+                </div>
+
+                <!-- 9. Alasan Mengikuti Kegiatan (Textarea) -->
+                <div class="form-group full-width">
+                    <label for="alasan">Alasan Mengikuti Kegiatan *</label>
+                    <textarea id="alasan" name="alasan" rows="3" placeholder="Tuliskan harapan atau alasanmu mengikuti Open House Horizon..." required></textarea>
+                </div>
+
+                <!-- 10. Tombol Submit dan Reset -->
+                <div class="btn-group">
+                    <button type="submit" class="btn-submit">Daftar &amp; Cetak Tiket</button>
+                    <button type="reset" class="btn-reset" onclick="resetTiket()">Reset Form</button>
+                </div>
+            </form>
+
+            <!-- OUTPUT TIKET RETRO (Tersembunyi sebelum tombol Submit ditekan) -->
+            <div id="ticket-output-area">
+                <h3 class="ticket-heading">🎉 Pendaftaran Berhasil! Ini E-Ticket Kamu:</h3>
+                <p class="ticket-subtext">Simpan atau <em>screenshot</em> tiket di bawah ini untuk ditunjukkan di meja registrasi.</p>
+
+                <div class="ticket-wrapper">
+                    <div class="ticket-inner">
+                        <!-- Sisi Kiri Tiket -->
+                        <div class="ticket-left">
+                            ♥ ADMITS ONE ♥
+                        </div>
+
+                        <!-- Sisi Tengah Tiket (Diisi otomatis oleh JavaScript) -->
+                        <div class="ticket-center">
+                            <div class="ticket-quote">
+                                "Explore Your Future &amp; Build Innovation at Horizon"
+                            </div>
+                            <div class="ticket-details-grid">
+                                <div class="ticket-detail-box">
+                                    <strong>Jadwal:</strong> <span id="out-hari">Hari ke-1</span>
+                                </div>
+                                <div class="ticket-detail-box">
+                                    <strong>Kontak:</strong> <span id="out-kontak">-</span>
+                                </div>
+                            </div>
+                            <div class="ticket-main-title">
+                                <h3>Open House Horizon</h3>
+                                <div class="ticket-participant" id="out-nama">NAMA PESERTA</div>
+                            </div>
+                        </div>
+
+                        <!-- Sisi Kanan Tiket (Nomor Kursi & Barcode) -->
+                        <div class="ticket-right">
+                            <div class="seat-info">
+                                SEAT:<br>
+                                <span id="out-seat" class="seat-number">0014</span><br>
+                                ♥
+                            </div>
+                            <div class="barcode"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: OFFICIAL MERCHANDISE -->
+        <section id="merchandise">
+            <h2 class="section-title">Official Merchandise Open House</h2>
+            <p>Lengkapi pengalaman kunjunganmu dengan koleksi <em>merchandise</em> edisi terbatas bertema Maroon &amp; Butter Yellow!</p>
+
+           <div class="merch-grid">
+                <!-- Kartu Produk 1: Totebag Open House Horizon -->
+                <div class="merch-card">
+                    <img src="gambar/totebag.jpeg" alt="Canvas Tote Bag Horizon" class="merch-img">
+                    <div class="merch-info">
+                        <h4>Horizon Patch Tote Bag</h4>
+                        <p class="merch-desc">Tote bag kanvas tebal dengan <em>patch</em> bertema <em>maroonU</em>, maskot Roblox, dan aksen <em>butter yellow</em>.</p>
+                        <div class="merch-price">Rp 45.000</div>
+                    </div>
+                    <button type="button" class="btn-merch" onclick="pesanMerch('Horizon Patch Tote Bag')">Pre-Order Sekarang</button>
+                </div>
+
+                <!-- Kartu Produk 2: Enamel Pins maroonU -->
+                <div class="merch-card">
+                    <img src="gambar/enamel.jpg" alt="maroonU Enamel Pins" class="merch-img">
+                    <div class="merch-info">
+                        <h4>Horizon "maroonU" Enamel Pins</h4>
+                        <p class="merch-desc">Pin enamel logam edisi khusus <em>Horizon "maroonU"</em> dengan detail warna <em>maroon</em> dan <em>butter yellow</em>.</p>
+                        <div class="merch-price">Rp 20.000 / pcs</div>
+                    </div>
+                    <button type="button" class="btn-merch" onclick="pesanMerch('Horizon maroonU Enamel Pins')">Pre-Order Sekarang</button>
+                </div>
+
+                <!-- Kartu Produk 3: Custom Keychain Roblox -->
+                <div class="merch-card">
+                    <img src="gambar/roblox.jpg" alt="Roblox Keychain Horizon" class="merch-img">
+                    <div class="merch-info">
+                        <h4>Horizon x Roblox Custom Keychain</h4>
+                        <p class="merch-desc">Gantungan kunci akrilik karakter <em>Horizon University on Roblox</em> lengkap dengan kartu kemasan tematik.</p>
+                        <div class="merch-price">Rp 15.000</div>
+                    </div>
+                    <button type="button" class="btn-merch" onclick="pesanMerch('Horizon x Roblox Custom Keychain')">Pre-Order Sekarang</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= 4. FOOTER ================= -->
+    <footer>
+        <p><strong>Universitas Horizon Indonesia</strong></p>
+        <p class="footer-address">Jl. Pangkal Perjuangan KM 1, Tanjungpura, Karawang Barat, Jawa Barat 41316</p>
+        <p class="footer-copy">&copy; 2026 Panitia Open House Horizon.</p>
+    </footer>
+
+    <!-- Menghubungkan file HTML dengan file JavaScript eksternal -->
+    <script src="script.js"></script>
+</body>
+</html>
