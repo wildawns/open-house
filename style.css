@@ -17,6 +17,11 @@
     padding: 0;
 }
 
+html, body {
+    max-width: 100%;
+    overflow-x: hidden; /* Mencegah layar bergeser ke samping di mode HP */
+}
+
 body {
     font-family: 'Plus Jakarta Sans', sans-serif;
     background-color: var(--butter-light);
@@ -45,21 +50,24 @@ header h1 {
     font-size: 2.5rem;
     letter-spacing: 1px;
     margin-bottom: 0.5rem;
+    overflow-wrap: break-word;
 }
 
 nav {
     background-color: var(--maroon-dark);
-    padding: 0.8rem;
-    position: sticky; /* Membuat menu tetap menempel di atas saat di-scroll */
+    padding: 0.8rem 1rem;
+    position: sticky;
     top: 0;
     z-index: 100;
-    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 18px;
 }
 
 nav a {
     color: var(--butter-yellow);
     text-decoration: none;
-    margin: 0 15px;
     font-weight: 600;
     font-size: 0.95rem;
     transition: color 0.3s;
@@ -85,7 +93,7 @@ section {
     border-radius: 16px;
     padding: 2rem;
     margin-bottom: 2.5rem;
-    box-shadow: 6px 6px 0px var(--maroon); /* Efek bayangan tegas bergaya retro */
+    box-shadow: 6px 6px 0px var(--maroon);
 }
 
 .section-title {
@@ -107,6 +115,8 @@ section {
 
 .poster-img {
     width: 100%;
+    height: auto;
+    display: block;
     border-radius: 12px;
     border: 3px solid var(--maroon);
 }
@@ -122,10 +132,18 @@ section {
 /* =========================================================
    4. TABEL JADWAL & VIDEO IFRAME
    ========================================================= */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin-top: 1rem;
+    border-radius: 8px;
+}
+
 table {
     width: 100%;
+    min-width: 560px; /* Menjaga kolom tetap proporsional saat di-scroll di HP */
     border-collapse: collapse;
-    margin-top: 1rem;
     background-color: var(--butter-light);
 }
 
@@ -140,14 +158,13 @@ th {
     color: var(--butter-yellow);
 }
 
-/* Mewarnai baris genap tabel dengan butter yellow */
 tr:nth-child(even) {
     background-color: var(--butter-yellow);
 }
 
 .video-container {
     position: relative;
-    padding-bottom: 56.25%; /* Rasio aspek video 16:9 */
+    padding-bottom: 56.25%;
     height: 0;
     overflow: hidden;
     border-radius: 12px;
@@ -175,6 +192,7 @@ tr:nth-child(even) {
 .form-group {
     display: flex;
     flex-direction: column;
+    min-width: 0; /* Mencegah input/select mendorong lebar grid */
 }
 
 .form-group.full-width {
@@ -194,6 +212,7 @@ input[type="tel"],
 input[type="date"],
 select,
 textarea {
+    width: 100%;
     padding: 10px 12px;
     border: 2px solid var(--maroon);
     border-radius: 8px;
@@ -209,6 +228,7 @@ input:focus, select:focus, textarea:focus {
 
 .radio-group {
     display: flex;
+    flex-wrap: wrap;
     gap: 1.5rem;
     padding: 8px 0;
 }
@@ -259,7 +279,7 @@ button:active {
    6. DESAIN OUTPUT TIKET RETRO (ADMITS ONE)
    ========================================================= */
 #ticket-output-area {
-    display: none; /* Disembunyikan saat awal halaman dibuka */
+    display: none;
     margin-top: 2.5rem;
     padding-top: 2rem;
     border-top: 2px dashed var(--maroon);
@@ -286,7 +306,6 @@ button:active {
     background-color: var(--butter-yellow);
 }
 
-/* Bagian Kiri Tiket (Teks Vertikal ADMITS ONE) */
 .ticket-left {
     border-right: 2px dashed var(--maroon);
     display: flex;
@@ -302,13 +321,13 @@ button:active {
     font-size: 1.1rem;
 }
 
-/* Bagian Tengah Tiket */
 .ticket-center {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     text-align: left;
     color: var(--maroon);
+    min-width: 0;
 }
 
 .ticket-quote {
@@ -329,6 +348,7 @@ button:active {
 
 .ticket-detail-box {
     padding: 8px 15px;
+    overflow-wrap: anywhere; /* Menghindari email/kontak panjang menjebol kotak */
 }
 
 .ticket-detail-box:first-child {
@@ -357,9 +377,10 @@ button:active {
     padding: 3px 12px;
     border-radius: 4px;
     margin-top: 4px;
+    max-width: 100%;
+    overflow-wrap: anywhere;
 }
 
-/* Bagian Kanan Tiket (Kursi & Barcode) */
 .ticket-right {
     border-left: 2px dashed var(--maroon);
     display: flex;
@@ -378,7 +399,6 @@ button:active {
 
 .seat-number { font-size: 1.1rem; }
 
-/* Membuat pola barcode menggunakan CSS gradient */
 .barcode {
     height: 90px;
     width: 55px;
@@ -456,7 +476,7 @@ button:active {
     width: 100%;
     background-color: var(--maroon);
     color: var(--butter-yellow);
-    padding: 8px;
+    padding: 10px 8px;
     font-size: 0.9rem;
     border: none;
     border-top: 2px solid var(--maroon);
@@ -468,7 +488,7 @@ button:active {
 }
 
 /* =========================================================
-   8. FOOTER & RESPONSIVE (TAMPILAN HP)
+   8. FOOTER & RESPONSIVE (MODE TABLET & HP)
    ========================================================= */
 footer {
     background-color: var(--maroon);
@@ -482,36 +502,102 @@ footer {
 .footer-address { font-size: 0.85rem; margin-top: 0.4rem; }
 .footer-copy { font-size: 0.8rem; margin-top: 0.8rem; opacity: 0.85; }
 
+/* Penyesuaian layar HP & tablet kecil */
 @media (max-width: 768px) {
-    .about-grid, .form-grid {
+    header {
+        padding: 1.8rem 1rem;
+    }
+
+    header h1 {
+        font-size: 1.85rem;
+    }
+
+    nav a {
+        font-size: 0.85rem;
+    }
+
+    main {
+        margin: 1.25rem auto;
+        padding: 0 1rem;
+    }
+
+    section {
+        padding: 1.25rem;
+        margin-bottom: 1.75rem;
+        box-shadow: 4px 4px 0px var(--maroon);
+    }
+
+    .section-title {
+        font-size: 1.45rem;
+    }
+
+    .about-grid,
+    .form-grid,
+    .ticket-details-grid {
         grid-template-columns: 1fr;
     }
-    .form-group.full-width, .btn-group {
+
+    .form-group.full-width,
+    .btn-group {
         grid-column: span 1;
     }
+
+    .btn-group {
+        flex-direction: column;
+    }
+
+    .ticket-wrapper {
+        padding: 8px;
+    }
+
     .ticket-inner {
         grid-template-columns: 1fr;
+        min-height: auto;
     }
+
     .ticket-left {
         writing-mode: horizontal-tb;
         transform: none;
         border-right: none;
         border-bottom: 2px dashed var(--maroon);
+        padding: 8px;
+        font-size: 0.95rem;
     }
+
+    .ticket-detail-box:first-child {
+        border-right: none;
+        border-bottom: 2px dashed var(--maroon);
+    }
+
+    .ticket-main-title h3 {
+        font-size: 1.5rem;
+    }
+
     .ticket-right {
         border-left: none;
         border-top: 2px dashed var(--maroon);
         flex-direction: row;
+        padding: 12px;
+        gap: 12px;
     }
+
     .barcode {
-        height: 35px;
-        width: 100px;
+        height: 36px;
+        width: 110px;
         background: repeating-linear-gradient(
             to right,
             var(--maroon),
             var(--maroon) 3px,
             transparent 3px,
-            transparent 6px
+            transparent 6px,
+            var(--maroon) 6px,
+            var(--maroon) 7px,
+            transparent 7px,
+            transparent 11px
         );
+    }
+
+    .merch-grid {
+        grid-template-columns: 1fr;
     }
 }
